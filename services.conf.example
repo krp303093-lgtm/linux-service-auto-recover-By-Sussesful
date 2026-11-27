@@ -1,0 +1,11 @@
+# Comma-separated list of systemd services to monitor and auto-recover
+SERVICES="docker,ssh"
+
+# Log file path
+LOG_FILE="/var/log/service-auto-recover.log"
+
+# Max restart attempts per run
+MAX_ATTEMPTS=2
+
+# Seconds to wait between restart attempts
+RETRY_DELAY=3
